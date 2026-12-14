@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IP 信使 · 帮助文档</title>
+<link rel="stylesheet" href="assets/css/fontawesome.min.css">
+<link rel="stylesheet" href="assets/css/fa-solid.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+  <div class="brand">
+    <span class="logo"><img src="assets/img/app-icon.png" alt=""></span>
+    <span class="name" id="brandName">IP 信使</span>
+  </div>
+
+  <div class="spacer"></div>
+
+  <div class="search" id="searchBox">
+    <i class="fa-solid fa-magnifying-glass icon"></i>
+    <input type="text" id="searchInput" autocomplete="off" spellcheck="false">
+    <button class="clear" id="searchClear" aria-label="Clear"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+
+  <div class="lang-select" id="langSelect">
+    <button id="langButton" aria-haspopup="listbox">
+      <i class="fa-solid fa-globe"></i>
+      <span class="lang-label" id="langLabel">中文（简体，中国）</span>
+      <i class="fa-solid fa-caret-down caret"></i>
+    </button>
+    <div class="lang-menu" id="langMenu" role="listbox">
+      <input type="text" class="lang-search" id="langSearch" placeholder="Search language…">
+      <div id="langList"></div>
+    </div>
+  </div>
+
+  <button class="icon-btn" id="themeToggle" aria-label="Theme">
+    <i class="fa-solid fa-moon"></i>
+  </button>
+</div>
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="sidebar" id="sidebar">
+  <div id="navRoot"></div>
+  <div class="nav-empty" id="navEmpty">No results</div>
+  <div class="sidebar-footer">
+    <div class="sf-author">作者 · Author: 蔡陈水 (Chenshui Cai)</div>
+    <div class="sf-mail">邮箱 · Email: 7988069@qq.com</div>
+  </div>
+</aside>
+
+<main class="content" id="content">
+  <div class="content-inner" id="contentInner"></div>
+</main>
+
+<!-- 语言清单 -->
+<script src="assets/js/locales.js"></script>
+<!-- 内容（每语言一个文件，按需加载，缺失时回退英文） -->
+<script src="assets/js/content/en-US.js"></script>
+<script src="assets/js/content/zh-CN.js"></script>
+<!-- 引擎 -->
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
