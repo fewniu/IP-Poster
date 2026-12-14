@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IP 信使（IP Poster）隐私政策 · Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0;
+    padding: 2.5rem 1.25rem 4rem;
+    font-family: "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    color: #1f2937;
+    background: #f8fafc;
+  }
+  .doc {
+    max-width: 860px;
+    margin: 0 auto;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 2.5rem 3rem;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, .06);
+  }
+  h1 { font-size: 1.9rem; line-height: 1.3; margin: 0 0 .75rem; color: #0f172a; }
+  h2 { font-size: 1.35rem; margin: 2.4rem 0 .8rem; padding-top: 1rem; border-top: 1px solid #e2e8f0; color: #0f172a; }
+  h3 { font-size: 1.05rem; margin: 1.6rem 0 .5rem; color: #0f172a; }
+  p { margin: .6rem 0; }
+  a { color: #2563eb; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  hr { border: 0; border-top: 1px solid #e2e8f0; margin: 2rem 0; }
+  ul, ol { margin: .5rem 0 .9rem; padding-left: 1.4rem; }
+  li { margin: .25rem 0; }
+  code {
+    font-family: Consolas, "Cascadia Mono", monospace;
+    font-size: .88em;
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    padding: .1em .35em;
+    word-break: break-all;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.4rem; font-size: .95rem; }
+  th, td { border: 1px solid #e2e8f0; padding: .55rem .7rem; text-align: left; vertical-align: top; }
+  th { background: #f1f5f9; font-weight: 600; }
+  strong { font-weight: 600; }
+  @media (max-width: 700px) {
+    .doc { padding: 1.5rem 1.1rem; }
+    body { padding: 1rem .5rem 2rem; }
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #d1d5db; background: #0b1220; }
+    .doc { background: #111827; border-color: #1f2937; box-shadow: none; }
+    h1, h2, h3 { color: #f3f4f6; }
+    h2 { border-top-color: #1f2937; }
+    hr { border-top-color: #1f2937; }
+    th, td { border-color: #1f2937; }
+    th { background: #1f2937; }
+    code { background: #1f2937; border-color: #374151; }
+    a { color: #93c5fd; }
+  }
+</style>
+</head>
+<body>
+<main class="doc">
+<h1 id="ip-信使ip-poster隐私政策">IP 信使（IP Poster）隐私政策</h1>
+<p><strong>生效日期 / Effective date:</strong> 2026-12-14 <strong>适用于 / Applies to:</strong> IP Poster 1.0（Microsoft Store 版、后台服务版与便携版）</p>
+<p><a href="#中文">中文</a> · <a href="#english">English</a></p>
+<hr>
+<h2 id="中文">中文</h2>
+<h3 id="1-概要">1. 概要</h3>
+<p>IP 信使（IP Poster）是一款完全运行在你自己的电脑上的桌面工具，用于检测公网 IP 与本机网卡地址的变化，并通过你配置的邮箱发送通知。</p>
+<ul>
+<li><strong>开发者不收集、不接收、不存储你的任何数据。</strong>
+</li>
+<li>没有账户体系，没有遥测、统计分析、广告或崩溃上报。
+</li>
+<li>没有开发者服务器；卸载后也不会在服务器端留下任何副本。
+</li></ul>
+<h3 id="2-本机保存的数据">2. 本机保存的数据</h3>
+<p>软件把运行所需的数据保存在本机的 IPPoster 数据目录（默认 <code>%ProgramData%\IPPoster</code>，可在设置页打开）：</p>
+<table>
+<thead><tr><th>文件 / 位置</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td><code>config.json</code></td><td>SMTP 服务器、账号、收件人、检测源、监控间隔、设备名称、语言等设置</td></tr>
+<tr><td><code>history.json</code></td><td>IP 变化记录（时间、原 IP、新 IP、邮件状态）</td></tr>
+<tr><td><code>logs\ip-YYYYMMDD.log</code></td><td>运行日志</td></tr>
+<tr><td><code>ipv6-backup.txt</code> / <code>ipv6-last-result.txt</code></td><td>IPv6 修复前的注册表备份与最近一次结果</td></tr>
+<tr><td>注册表 <code>HKLM\SYSTEM\CurrentControlSet\Services\IPPosterMonitor\Parameters</code></td><td>后台服务读取的订阅授权状态缓存</td></tr>
+</tbody></table>
+<p>其中 SMTP 密码使用 Windows DPAPI 加密保存，且加密与当前计算机绑定。上述数据<strong>不会</strong>上传给开发者或任何数据分析服务。</p>
+<h3 id="3-网络通信">3. 网络通信</h3>
+<p>软件不会把你的设置、日志或检测记录上传到任何服务器。它只在以下情况下联网：</p>
+<ol>
+<li><strong>获取公网 IP / IPv6 地址</strong>：向你可在 <code>config.json</code> 中增删的 IP 查询服务发出 HTTPS 请求，以读取本机的公网地址。
+<ul>
+<li>默认 IPv4 源：<code>api.ipify.org</code>、<code>ipv4.icanhazip.com</code>、<code>ifconfig.me</code>、<code>ipinfo.io</code>、<code>4.ipw.cn</code>、<code>myip.ipip.net</code>
+</li>
+<li>默认 IPv6 源：<code>api6.ipify.org</code>、<code>ipv6.icanhazip.com</code>
+</li></ul>
+<p>这些请求只用于取得地址，软件不会向它们发送邮箱、设备名称、设置或日志。与任何网页请求一样，服务方能够看到发起请求的 IP 地址和标准技术信息（如 User-Agent）。这些服务各有自己的隐私政策。</p>
+</li>
+<li><strong>通知邮件</strong>：通知邮件（公网 IP、本机网卡信息、设备名称、时间）仅通过你填写的 SMTP 服务器发送给你指定的收件人。开发者不会收到这些邮件，也无法访问你的邮箱；你的邮件服务商的隐私政策适用。
+</li>
+<li><strong>微软商店</strong>：试用期、订阅、购买与续费由微软商店处理，扣费与退款按其条款执行，适用 Microsoft 的隐私声明。软件只在本机通过商店 API 读取授权状态，不接触你的支付信息。
+</li></ol>
+<p>除此之外，软件不连接其它任何服务器。</p>
+<h3 id="4-开发者不收集的信息">4. 开发者不收集的信息</h3>
+<p>开发者不收集姓名、邮箱、电话、地址、账号、支付信息、位置、联系人、文件内容或使用统计，也不使用设备标识符进行跟踪。软件不投放广告，也不出售或共享数据——因为开发者根本没有这些数据。</p>
+<h3 id="5-后台监测服务可选">5. 后台监测服务（可选）</h3>
+<p>设置页可启用后台 Windows 服务。它以 SYSTEM 身份在开机后运行（无需用户登录），使用与主程序相同的本地配置、历史记录和日志，不增加任何数据收集。该服务只在你手动启用或卸载时由系统服务管理器管理。</p>
+<h3 id="6-数据安全">6. 数据安全</h3>
+<p>所有数据保存在本机。SMTP 密码以 Windows DPAPI 加密，防日志被直接读取；软件没有远程存储，因此不存在服务器端泄露的途径。请注意：能访问你计算机的人仍可能读取 <code>%ProgramData%\IPPoster</code> 下的内容。</p>
+<h3 id="7-数据保留与删除">7. 数据保留与删除</h3>
+<p>数据保留在你的电脑上，直到你主动删除：</p>
+<ol>
+<li>在设置页点击打开数据目录，或直接打开 <code>%ProgramData%\IPPoster</code>；
+</li>
+<li>删除该文件夹即可清除全部本地数据（含配置、历史与日志）；
+</li>
+<li>卸载应用不会自动删除该文件夹，如需彻底清除请在卸载后手动删除。
+</li></ol>
+<p>由于没有任何远程存储，删除后不存在服务器端副本。</p>
+<h3 id="8-儿童">8. 儿童</h3>
+<p>本软件不面向儿童，也不会收集任何人的信息。开发者没有任何用户数据可供留存。</p>
+<h3 id="9-第三方服务">9. 第三方服务</h3>
+<p>IP 查询服务、你的邮件服务商和微软商店各自独立处理数据，请参阅它们各自的隐私政策。开发者无法控制这些第三方。</p>
+<h3 id="10-政策变更">10. 政策变更</h3>
+<p>本政策会随软件版本更新。最新版本随帮助文档一起发布在本文件中；如有重大变更，会在应用内或更新说明中提示。</p>
+<h3 id="11-联系方式">11. 联系方式</h3>
+<p>开发者：蔡陈水（Chenshui Cai） 邮箱：7988069@qq.com</p>
+<hr>
+<h2 id="english">English</h2>
+<h3 id="1-overview">1. Overview</h3>
+<p>IP Poster (IP 信使) is a desktop utility that runs entirely on your own computer. It detects changes to your public IP address and local network adapter addresses, and sends notifications through the mailbox you configure.</p>
+<ul>
+<li><strong>The developer does not collect, receive, or store any of your data.</strong>
+</li>
+<li>There are no user accounts, and no telemetry, analytics, advertising, or crash reporting.
+</li>
+<li>There is no developer server, so nothing remains on the server side after you uninstall.
+</li></ul>
+<h3 id="2-data-stored-on-your-device">2. Data stored on your device</h3>
+<p>The app stores what it needs in the local IPPoster data directory (by default <code>%ProgramData%\IPPoster</code>; openable from the Settings page):</p>
+<table>
+<thead><tr><th>File / location</th><th>Contents</th></tr></thead>
+<tbody>
+<tr><td><code>config.json</code></td><td>SMTP server, account, recipients, detection sources, monitoring interval, device name, language, and related settings</td></tr>
+<tr><td><code>history.json</code></td><td>IP change records (time, old IP, new IP, mail status)</td></tr>
+<tr><td><code>logs\ip-YYYYMMDD.log</code></td><td>Runtime logs</td></tr>
+<tr><td><code>ipv6-backup.txt</code> / <code>ipv6-last-result.txt</code></td><td>Registry backup made before an IPv6 repair, and the latest result</td></tr>
+<tr><td>Registry <code>HKLM\SYSTEM\CurrentControlSet\Services\IPPosterMonitor\Parameters</code></td><td>Cached subscription-license state read by the background service</td></tr>
+</tbody></table>
+<p>The SMTP password is encrypted with Windows DPAPI and is bound to the current machine. None of this data is uploaded to the developer or to any analytics service.</p>
+<h3 id="3-network-communications">3. Network communications</h3>
+<p>The app does not upload your settings, logs, or detection records to any server. It goes online only in the following cases:</p>
+<ol>
+<li><strong>Reading your public IP / IPv6 address</strong>: HTTPS requests to the IP lookup services listed in <code>config.json</code> (you can add or remove them).
+<ul>
+<li>Default IPv4 sources: <code>api.ipify.org</code>, <code>ipv4.icanhazip.com</code>, <code>ifconfig.me</code>, <code>ipinfo.io</code>, <code>4.ipw.cn</code>, <code>myip.ipip.net</code>
+</li>
+<li>Default IPv6 sources: <code>api6.ipify.org</code>, <code>ipv6.icanhazip.com</code>
+</li></ul>
+<p>These requests are only used to obtain the address. The app does not send them your mailbox, device name, settings, or logs. As with any web request, the service can see the requesting IP address and standard technical information (such as a User-Agent). Each service has its own privacy policy.</p>
+</li>
+<li><strong>Notification email</strong>: notification emails (public IP, local adapter information, device name, time) are sent only through the SMTP server you enter, to the recipients you specify. The developer never receives these emails and has no access to your mailbox. Your email provider's privacy policy applies.
+</li>
+<li><strong>Microsoft Store</strong>: trials, subscriptions, purchases, and renewals are handled by the Microsoft Store under its own terms, and Microsoft's privacy statement applies to billing and refunds. The app only reads the license state locally through the Store API and never sees your payment information.
+</li></ol>
+<p>Beyond these, the app contacts no other server.</p>
+<h3 id="4-what-the-developer-does-not-collect">4. What the developer does not collect</h3>
+<p>The developer collects no name, email address, phone number, postal address, account, payment information, location, contacts, file contents, or usage statistics, and uses no device identifiers for tracking. The app shows no advertising, and no data is sold or shared — the developer simply does not have any.</p>
+<h3 id="5-background-monitoring-service-optional">5. Background monitoring service (optional)</h3>
+<p>The Settings page can enable a background Windows service. It runs as SYSTEM after boot (no user login required) and uses the same local configuration, history, and logs as the main app. It adds no data collection. The service is managed by Windows Service Control only when you enable or uninstall it.</p>
+<h3 id="6-data-security">6. Data security</h3>
+<p>All data stays on your device. The SMTP password is encrypted with Windows DPAPI so it is not readable directly from the log or config files. Because nothing is stored remotely, there is no server-side breach path. Note that anyone with access to your computer may still be able to read the contents of <code>%ProgramData%\IPPoster</code>.</p>
+<h3 id="7-retention-and-deletion">7. Retention and deletion</h3>
+<p>Data stays on your computer until you remove it:</p>
+<ol>
+<li>Open the data directory from the Settings page, or open <code>%ProgramData%\IPPoster</code> directly;
+</li>
+<li>Delete that folder to erase all local data (configuration, history, and logs);
+</li>
+<li>Uninstalling the app does not delete this folder automatically. To remove everything, delete it after uninstalling.
+</li></ol>
+<p>Because nothing is stored remotely, no server-side copy exists after deletion.</p>
+<h3 id="8-children">8. Children</h3>
+<p>This app is not directed at children and collects no one's information. The developer holds no user data at all.</p>
+<h3 id="9-third-party-services">9. Third-party services</h3>
+<p>IP lookup services, your email provider, and the Microsoft Store each process data independently. Please refer to their own privacy policies. The developer does not control these third parties.</p>
+<h3 id="10-changes-to-this-policy">10. Changes to this policy</h3>
+<p>This policy may be updated with new releases. The latest version is published in this file alongside the help documentation; material changes will be noted in the app or in the release notes.</p>
+<h3 id="11-contact">11. Contact</h3>
+<p>Developer: Chenshui Cai (蔡陈水) Email: 7988069@qq.com</p>
+</main>
+</body>
+</html>
