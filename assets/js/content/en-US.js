@@ -241,12 +241,12 @@ window.DOC_I18N["en-US"] = {
         {
           id: "ref-license", title: "Trial and subscription",
           blocks: [
-            { html: `<p>IP Poster is free to try for <strong>30 days</strong> with all features enabled. After the trial it is <strong>US$1.99 per year</strong>, billed through the <strong>Microsoft Store</strong>.</p>
+            { html: `<p>IP Poster itself is <strong>free</strong> on the Microsoft Store. Change notifications are provided by the subscription add-on: <strong>US$1.99 per year</strong>, including a <strong>1-month free trial</strong>. The trial and billing are managed entirely by the Microsoft Store.</p>
               <ul>
-                <li><strong>Trial</strong> — 30 days, full functionality.</li>
                 <li><strong>Subscription</strong> — US$1.99/year via Microsoft Store. Licensing follows your Microsoft account, so reinstalling or moving to another PC with the same account restores it automatically.</li>
+                <li><strong>Free trial</strong> — 1 month, full functionality, started when you get the subscription in the Store.</li>
                 <li><strong>After expiry</strong> — new IP-change emails stop and a renewal reminder is sent instead; renewing restores all notifications.</li>
-                <li><strong>Status</strong> — the software checks subscription state through the Microsoft Store at startup; you can also see it in the About dialog.</li>
+                <li><strong>Status</strong> — the software only reads the Microsoft Store license state and keeps no timer of its own; remaining days show on the main banner and in the About dialog.</li>
               </ul>` },
             { note: "info", title: "See days left in About", body: "The About dialog shows trial days left, an expiring-soon notice, or the subscribed state. After expiry, renew via the Store using the Subscribe entry in the tray menu or the About dialog." },
             { note: "warn", title: "Manage billing in the Store", body: "Purchase, renewal, cancellation and refunds are handled by the Microsoft Store. Subscription and payment rules follow the Store's terms." },

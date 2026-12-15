@@ -237,12 +237,12 @@ window.DOC_I18N["zh-CN"] = {
         {
           id: "ref-license", title: "试用与订阅",
           blocks: [
-            { html: `<p>IP 信使可免费试用 <strong>30 天</strong>，功能全开。试用期结束后为 <strong>每年 1.99 美元</strong>，通过 <strong>微软商店</strong>扣费。</p>
+            { html: `<p>IP 信使本身在微软商店<strong>免费下载</strong>；IP 变化通知功能由<strong>订阅加载项</strong>提供：<strong>每年 1.99 美元</strong>，含 <strong>1 个月免费试用</strong>，试用与扣费均由微软商店管理。</p>
               <ul>
-                <li><strong>试用期</strong>——30 天，功能完整。</li>
                 <li><strong>订阅</strong>——每年 1.99 美元，经微软商店。授权跟随你的微软账号，重装或换到另一台电脑（同一账号）会自动恢复。</li>
+                <li><strong>免费试用</strong>——1 个月，功能完整，在商店获取订阅时自动开始。</li>
                 <li><strong>到期后</strong>——不再发送新的 IP 变化邮件，改为发送续订提醒；续订后恢复全部通知。</li>
-                <li><strong>状态</strong>——软件在启动时通过微软商店检查订阅状态，也可在「关于」对话框查看。</li>
+                <li><strong>状态</strong>——软件只读取微软商店的授权状态，不自行计时；剩余天数显示在主界面横幅和「关于」对话框中。</li>
               </ul>` },
             { note: "info", title: "在「关于」里看剩余天数", body: "「关于」对话框会显示试用剩余天数、即将到期提醒或已订阅状态。到期后可通过托盘菜单或「关于」里的订阅入口前往微软商店续订。" },
             { note: "warn", title: "在商店管理扣费", body: "购买、续费、取消与退款均由微软商店处理，订阅与付款规则以微软商店条款为准。" },

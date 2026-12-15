@@ -237,12 +237,12 @@ window.DOC_I18N["da-DK"] = {
         {
           id: "ref-license", title: "Prøveperiode og abonnement",
           blocks: [
-            { html: `<p>IP Poster kan prøves gratis i <strong>30 dage</strong> med alle funktioner aktiveret. Efter prøveperioden koster det <strong>1,99 US-dollar om året</strong>, faktureret via <strong>Microsoft Store</strong>.</p>
+            { html: `<p>Selve IP Poster er <strong>gratis</strong> i Microsoft Store. Ændringsmeddelelser kommer fra <strong>abonnementstilføjelsen</strong>: <strong>1,99 USD om året</strong> inklusive <strong>1 måneds gratis prøveperiode</strong>.</p>
               <ul>
-                <li><strong>Prøveperiode</strong> — 30 dage, fuld funktionalitet.</li>
-                <li><strong>Abonnement</strong> — 1,99 US$/år via Microsoft Store. Licenseringen følger din Microsoft-konto, så geninstallation eller flytning til en anden pc med den samme konto gendanner det automatisk.</li>
-                <li><strong>Efter udløb</strong> — nye IP-ændringsmails stopper og en fornyelsespåmindelse sendes i stedet; fornyelse genopliver alle meddelelser.</li>
-                <li><strong>Status</strong> — softwaren kontrollerer abonnementsstatusen via Microsoft Store ved start; du kan også se den i dialogboksen Om.</li>
+                <li><strong>Abonnement</strong> — 1,99 USD/år via Microsoft Store; licenzen følger din Microsoft-konto.</li>
+                <li><strong>Gratis prøveperiode</strong> — 1 måned, fuld funktionalitet.</li>
+                <li><strong>Efter udløb</strong> — nye e-mails om IP-ændringer stopper; der sendes i stedet en fornyelsespåmindelse.</li>
+                <li><strong>Status</strong> — softwaren læser kun licensstatus fra Microsoft Store; resterende dage vises på hovedbanneret og i Om.</li>
               </ul>` },
             { note: "info", title: "Se dage tilbage i Om", body: "Dialogboksen Om viser prøvedage tilbage, en snart-udløber-advarsel eller abonnementsstatus. Efter udløb, forny via Store ved hjælp af Abonnér-punktet i systembakkemenuen eller dialogboksen Om." },
             { note: "warn", title: "Administrér fakturering i Store", body: "Køb, fornyelse, annullering og refunderinger håndteres af Microsoft Store. Abonnements- og betalingsregler følger Storens vilkår." },

@@ -237,12 +237,12 @@ window.DOC_I18N["nl-NL"] = {
         {
           id: "ref-license", title: "Proefperiode en abonnement",
           blocks: [
-            { html: `<p>IP Poster is <strong>30 dagen</strong> gratis te proberen met alle functies ingeschakeld. Na de proefperiode kost het <strong>1,99 US-dollar per jaar</strong>, gefactureerd via de <strong>Microsoft Store</strong>.</p>
+            { html: `<p>IP Poster zelf is <strong>gratis</strong> in de Microsoft Store. Wijzigingsmeldingen komen van het <strong>abonnement-add-on</strong>: <strong>1,99 US-dollar per jaar</strong>, inclusief <strong>1 maand gratis proefperiode</strong>.</p>
               <ul>
-                <li><strong>Proefperiode</strong> — 30 dagen, volledige functionaliteit.</li>
-                <li><strong>Abonnement</strong> — 1,99 US$/jaar via Microsoft Store. Licenties volgen uw Microsoft-account, dus opnieuw installeren of verplaatsen naar een andere pc met hetzelfde account herstelt het automatisch.</li>
-                <li><strong>Na verlopen</strong> — nieuwe IP-wijzigingsmails stoppen en een verlengingsherinnering wordt in plaats daarvan verstuurd; verlengen herstelt alle meldingen.</li>
-                <li><strong>Status</strong> — de software controleert de abonnementstatus via de Microsoft Store bij het starten; u kunt het ook in het dialoogvenster Over zien.</li>
+                <li><strong>Abonnement</strong> — 1,99 US-dollar/jaar via de Microsoft Store; de licentie volgt uw Microsoft-account.</li>
+                <li><strong>Gratis proefperiode</strong> — 1 maand, volledige functionaliteit.</li>
+                <li><strong>Na afloop</strong> — nieuwe e-mails over IP-wijzigingen stoppen en wordt een verlengingsherinnering gestuurd.</li>
+                <li><strong>Status</strong> — de software leest alleen de licentie van de Microsoft Store; resterende dagen staan op de hoofdbanner en in Info.</li>
               </ul>` },
             { note: "info", title: "Dagen over in Over zien", body: "Het dialoogvenster Over toont proefdagen over, een bijna-verlopen-waarschuwing of de geabonneerde status. Na verlopen, verleng via de Store met het Abonneren-item in het systeemvakmenu of het dialoogvenster Over." },
             { note: "warn", title: "Facturatie in de Store beheren", body: "Aankoop, verlenging, annulering en terugbetalingen worden afgehandeld door de Microsoft Store. Abonnements- en betalingsregels volgen de voorwaarden van de Store." },

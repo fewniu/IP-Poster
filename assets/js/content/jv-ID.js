@@ -241,12 +241,12 @@ window.DOC_I18N["jv-ID"] = {
         {
           id: "ref-license", title: "Uji coba lan langganan",
           blocks: [
-            { html: `<p>IP Poster gratis dicoba <strong>30 dina</strong> karo kabèh fitur aktif. Sawisé uji coba, regané <strong>1.99 dolar AS saben taun</strong>, ditagih liwat <strong>Microsoft Store</strong>.</p>
+            { html: `<p>Aplikasi IP Poster dhewe <strong>gratis</strong> ing Microsoft Store. Kabar owah-owahan IP diwenehake <strong>add-on langganan</strong>: <strong>US$1.99 saben taun</strong>, klebu <strong>coba gratis 1 sasi</strong>.</p>
               <ul>
-                <li><strong>Uji coba</strong> — 30 dina, fungsionalitas jangkep.</li>
-                <li><strong>Langganan</strong> — 1.99 dolar AS/taun liwat Microsoft Store. Lisènsi nutut akun Microsoft panjenengan, dadi nginstal manèh utawa pindhah menyang PC liya karo akun sing padha bakal mulihaké otomatis.</li>
-                <li><strong>Sawisé kadaluwarsa</strong> — email owah-owahan IP anyar mandheg lan pangiling perpanjangan dikirim tinimbang; ngperpanjang bakal mulihaké kabèh notifikasi.</li>
-                <li><strong>Status</strong> — piranti lunak mriksa status langganan liwat Microsoft Store nalika miwiti; panjenengan uga bisa ndeleng ing dialog Babagan.</li>
+                <li><strong>Langganan</strong> — US$1.99/taun liwat Microsoft Store; lisensiné nderekake akun Microsoft sampeyan.</li>
+                <li><strong>Coba gratis</strong> — 1 sasi, fungsionalitas jangkep.</li>
+                <li><strong>Sawisé kadaluwarsa</strong> — email owah-owahan IP anyar mandheg; dikirim pangeling-aling anyar.</li>
+                <li><strong>Status</strong> — piranti mung maca lisensi Microsoft Store; dina isih kari katon ing banner utama lan kothak Tentang.</li>
               </ul>` },
             { note: "info", title: "Deleng dina sing isih ing Babagan", body: "Dialog Babagan nuduhaké dina uji coba sing isih, cathetan arep kadaluwarsa, utawa status wis langganan. Sawisé kadaluwarsa, perpanjang liwat Store nganggo entri Langganan ing menu baki utawa dialog Babagan." },
             { note: "warn", title: "Atur penagihan ing Store", body: "Tuku, perpanjangan, pembatalan, lan pengembalian dana ditangani Microsoft Store. Aturan langganan lan pembayaran nutut katentuan Store." },

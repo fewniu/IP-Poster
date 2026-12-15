@@ -241,12 +241,12 @@ window.DOC_I18N["ha-NG"] = {
         {
           id: "ref-license", title: "Gwaji da biyan kuɗi",
           blocks: [
-            { html: `<p>IP Poster kyauta ne don gwadawa na <strong>kwanaki 30</strong> tare da kunna duk fasaloli. Bayan gwajin <strong>US$1.99 ne a kowace shekara</strong>, ana caje shi ta <strong>Microsoft Store</strong>.</p>
+            { html: `<p>Kanta IP Poster ɗin kanta <strong>kyauta</strong> ne akan Microsoft Store. Sanarwar canjin IP tanada bayarwa take yi daga <strong>ƙarin biyan kuɗi</strong>: <strong>$1.99 a shekara</strong>, tare da <strong>gwaji na wata 1</strong>.</p>
               <ul>
-                <li><strong>Gwaji</strong> — kwanaki 30, cikakken aiki.</li>
-                <li><strong>Biyan kuɗi</strong> — US$1.99/shekara ta Microsoft Store. Lasisin yana bin asusun Microsoft ɗinku, don haka sake shigarwa ko ƙaura zuwa wata PC tare da asusu ɗaya yana dawo da shi ta atomatik.</li>
-                <li><strong>Bayan ƙarewa</strong> — sabbin imel ɗin canjin IP suna tsayawa kuma ana aika tunatar da sabuntawa a maimakonsu; sabuntawa yana dawo da duk sanarwa.</li>
-                <li><strong>Matsayi</strong> — software yana duba matsayin biyan kuɗi ta Microsoft Store a lokacin farawa; kuna iya ganin shi kuma a cikin akwatin Game da.</li>
+                <li><strong>Biayan kuɗi</strong> — $1.99/shekara ta Microsoft Store; lasisi yana bin asusun Microsoft naka.</li>
+                <li><strong>Gwaji na kyauta</strong> — wata 1, cikakken aiki.</li>
+                <li><strong>Bayan ƙarewa</strong> — sabbin imel na canjin IP suna tsayawa; ana aika tunatar da sabuntawa.</li>
+                <li><strong>Matsayi</strong> — manhaja yana karanta lasisi daga Microsoft Store kawai; kwanakin da suka rage suna bayyana a babban banner da a Game da.</li>
               </ul>` },
             { note: "info", title: "Duba kwanakin da suka rage a Game da", body: "Akwatin Game da yana nuna kwanakin gwaji da suka rage, sanarwar kusa da ƙarewa, ko halin biyan kuɗi. Bayan ƙarewa, sabunta ta hanyar Store ta amfani da shigarwar biyan kuɗi a cikin menu na tray ko akwatin Game da." },
             { note: "warn", title: "Sarrafa biyan kuɗi a Store", body: "Sayi, sabuntawa, soke, da mayar da kuɗi ana gudanar da su ta Microsoft Store. Dokokin biyan kuɗi da biya suna bin sharuɗɗan Store." },

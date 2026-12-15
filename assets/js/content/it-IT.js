@@ -237,12 +237,12 @@ window.DOC_I18N["it-IT"] = {
         {
           id: "ref-license", title: "Prova e abbonamento",
           blocks: [
-            { html: `<p>IP Poster è gratuito da provare per <strong>30 giorni</strong> con tutte le funzioni attive. Dopo la prova costa <strong>1,99 dollari USA all'anno</strong>, fatturati tramite il <strong>Microsoft Store</strong>.</p>
+            { html: `<p>IP Poster di per sé è <strong>gratuito</strong> sul Microsoft Store. Le notifiche di cambiamento IP arrivano dal <strong>componente aggiuntivo di abbonamento</strong>: <strong>1,99 USD all'anno</strong>, con <strong>1 mese di prova gratuita</strong>.</p>
               <ul>
-                <li><strong>Prova</strong> — 30 giorni, funzionalità completa.</li>
-                <li><strong>Abbonamento</strong> — 1,99 US$/anno tramite il Microsoft Store. La licenza segue il tuo account Microsoft, quindi reinstallare o passare a un altro PC con lo stesso account la ripristina automaticamente.</li>
-                <li><strong>Dopo scadenza</strong> — le nuove e-mail di cambio IP si fermano e viene inviato un promemoria di rinnovo al loro posto; rinnovando si ripristinano tutte le notifiche.</li>
-                <li><strong>Stato</strong> — il software controlla lo stato dell'abbonamento tramite il Microsoft Store all'avvio.</li>
+                <li><strong>Abbonamento</strong> — 1,99 USD/anno tramite il Microsoft Store; la licenza segue il tuo account Microsoft.</li>
+                <li><strong>Prova gratuita</strong> — 1 mese, funzionalità completa.</li>
+                <li><strong>Dopo la scadenza</strong> — le nuove e-mail di cambio IP si fermano e al loro posto arriva un promemoria di rinnovo.</li>
+                <li><strong>Stato</strong> — il software legge solo la licenza del Microsoft Store; i giorni rimanenti sono nel banner principale e in Informazioni.</li>
               </ul>` },
             { note: "info", title: "Vedi giorni rimanenti in Info", body: "La finestra Info mostra i giorni di prova rimanenti, un avviso di scadenza imminente o lo stato abbonato. Dopo la scadenza, rinnova via Store usando la voce Abbonati nel menu del vassoio o la finestra Info." },
             { note: "warn", title: "Gestisci la fatturazione nello Store", body: "Acquisto, rinnovo, annullamento e rimborsi sono gestiti dal Microsoft Store. Le regole di abbonamento e pagamento seguono i termini dello Store." },

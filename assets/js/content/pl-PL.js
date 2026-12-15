@@ -241,12 +241,12 @@ window.DOC_I18N["pl-PL"] = {
         {
           id: "ref-license", title: "Okres próbny i subskrypcja",
           blocks: [
-            { html: `<p>IP Poster można wypróbować za darmo przez <strong>30 dni</strong> ze wszystkimi funkcjami. Po okresie próbnym kosztuje <strong>1.99 USD rocznie</strong>, rozliczane przez <strong>Microsoft Store</strong>.</p>
+            { html: `<p>Sama IP Poster jest <strong>darmowy</strong> w Microsoft Store. Powiadomienia o zmianach IP daje <strong>dodatek subskrypcji</strong>: <strong>1,99 USD rocznie</strong>, z <strong>1 miesiącem bezpłatnego okresu próbnego</strong>.</p>
               <ul>
-                <li><strong>Okres próbny</strong> — 30 dni, pełna funkcjonalność.</li>
-                <li><strong>Subskrypcja</strong> — 1.99 USD/rok przez Microsoft Store. Licencja jest powiązana z Twoim kontem Microsoft, więc po ponownej instalacji lub przeniesieniu na inny komputer z tym samym kontem zostanie przywrócona automatycznie.</li>
-                <li><strong>Po wygaśnięciu</strong> — nowe e-maile o zmianie IP przestają być wysyłane, zamiast nich pojawia się przypomnienie o odnowieniu; odnowienie przywraca wszystkie powiadomienia.</li>
-                <li><strong>Stan</strong> — program sprawdza stan subskrypcji przez Microsoft Store przy starcie; możesz go również zobaczyć w oknie O programie.</li>
+                <li><strong>Subskrypcja</strong> — 1,99 USD/rok przez Microsoft Store; licencja jest przypisana do konta Microsoft.</li>
+                <li><strong>Bezpłatny okres próbny</strong> — 1 miesiąc, pełna funkcjonalność.</li>
+                <li><strong>Po wygaśnięciu</strong> — nowe e-maile o zmianie IP zostają zatrzymane, a wysyłane jest przypomnienie o odnowieniu.</li>
+                <li><strong>Stan</strong> — oprogramowanie odczytuje tylko licencję z Microsoft Store; pozostałe dni są na głównym banerze i w oknie Informacje.</li>
               </ul>` },
             { note: "info", title: "Pozostałe dni w oknie O programie", body: "Okno dialogowe O programie pokazuje pozostałe dni okresu próbnego, powiadomienie o wkrótce wygasającej subskrypcji albo stan aktywnej subskrypcji. Po wygaśnięciu odnów subskrypcję przez sklep, korzystając z punktu w menu zasobnika lub w oknie O programie." },
             { note: "warn", title: "Zarządzaj płatnościami w sklepie", body: "Zakup, odnowienie, anulowanie i zwroty są obsługiwane przez Microsoft Store. Zasady subskrypcji i płatności podlegają regulaminowi sklepu." },

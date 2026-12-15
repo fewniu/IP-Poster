@@ -237,12 +237,12 @@ window.DOC_I18N["sv-SE"] = {
         {
           id: "ref-license", title: "Utvärdering och prenumeration",
           blocks: [
-            { html: `<p>IP Poster kan provas gratis i <strong>30 dagar</strong> med alla funktioner aktiverade. Efter utvärderingen kostar det <strong>1,99 US-dollar per år</strong>, fakturerat via <strong>Microsoft Store</strong>.</p>
+            { html: `<p>Själva IP Poster är <strong>gratis</strong> i Microsoft Store. Ändringsmeddelanden kommer från <strong>prenumerationstillägget</strong>: <strong>1,99 US-dollar per år</strong>, inklusive <strong>1 månads gratis provperiod</strong>.</p>
               <ul>
-                <li><strong>Utvärdering</strong> — 30 dagar, full funktionalitet.</li>
-                <li><strong>Prenumeration</strong> — 1,99 US$/år via Microsoft Store. Licensieringen följer ditt Microsoft-konto, så ominstallering eller flytt till en annan dator med samma konto återställer det automatiskt.</li>
-                <li><strong>Efter utgången</strong> — nya IP-ändringsmail stoppas och en förnyelsepåminnelse skickas istället; förnyelse återställer alla meddelanden.</li>
-                <li><strong>Status</strong> — programvaran kontrollerar prenumerationsstatusen via Microsoft Store vid start.</li>
+                <li><strong>Prenumeration</strong> — 1,99 US-dollar/år via Microsoft Store; licensen följer ditt Microsoft-konto.</li>
+                <li><strong>Gratis provperiod</strong> — 1 månad, full funktionalitet.</li>
+                <li><strong>Efter att det gått ut</strong> — nya e-postmeddelanden om IP-ändringar stoppas och ett förnyelsepåminnelse skickas.</li>
+                <li><strong>Status</strong> — programvaran läser bara licensen från Microsoft Store; återstående dagar visas i huvudbannern och i Om.</li>
               </ul>` },
             { note: "info", title: "Se dagar kvar i Om", body: "Dialogrutan Om visar utvärderingsdagar kvar, en snart-utgången-varning eller prenumerantstatus. Efter utgången, förnya via Store med Prenumerera-posten i systemfältsmenyn eller dialogrutan Om." },
             { note: "warn", title: "Hantera fakturering i Store", body: "Köp, förnyelse, avbokning och återbetalningar hanteras av Microsoft Store. Prenumerations- och betalningsregler följer Storens villkor." },

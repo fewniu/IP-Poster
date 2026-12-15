@@ -237,12 +237,12 @@ window.DOC_I18N["es-ES"] = {
         {
           id: "ref-license", title: "Prueba y suscripción",
           blocks: [
-            { html: `<p>IP Poster se puede probar gratis durante <strong>30 días</strong> con todas las funciones. Tras la prueba cuesta <strong>1,99 USD al año</strong>, facturado a través del <strong>Microsoft Store</strong>.</p>
+            { html: `<p>El propio IP Poster es <strong>gratuito</strong> en Microsoft Store. Las notificaciones de cambio de IP las da el <strong>complemento de suscripción</strong>: <strong>1,99 USD al año</strong>, con <strong>1 mes de prueba gratis</strong>.</p>
               <ul>
-                <li><strong>Prueba</strong> — 30 días, funcionalidad completa.</li>
-                <li><strong>Suscripción</strong> — 1,99 USD/año vía Microsoft Store. La licencia sigue a su cuenta de Microsoft, de modo que al reinstalar o pasar a otro PC (misma cuenta) se restaura automáticamente.</li>
-                <li><strong>Tras expiración</strong> — los nuevos correos de cambio de IP se detienen y se envía un recordatorio de renovación en su lugar; renovar restaura todas las notificaciones.</li>
-                <li><strong>Estado</strong> — la aplicación comprueba el estado de la suscripción a través del Microsoft Store al iniciar; también puede verlo en el cuadro Acerca de.</li>
+                <li><strong>Suscripción</strong> — 1,99 USD/año a través de Microsoft Store; la licencia sigue a tu cuenta de Microsoft.</li>
+                <li><strong>Prueba gratis</strong> — 1 mes, funcionalidad completa.</li>
+                <li><strong>Tras la expiración</strong> — los nuevos correos de cambio de IP se detienen y se envía un recordatorio de renovación.</li>
+                <li><strong>Estado</strong> — el software solo lee la licencia de Microsoft Store; los días restantes salen en el banner principal y en Acerca de.</li>
               </ul>` },
             { note: "info", title: "Ver días restantes en Acerca de", body: "El cuadro Acerca de muestra días de prueba restantes, aviso de expiración próxima o estado suscrito. Tras expirar, renueve en la Store usando la entrada Suscribirse en el menú de bandeja o el cuadro Acerca de." },
             { note: "warn", title: "Gestione la facturación en la tienda", body: "La compra, renovación, cancelación y devoluciones las gestiona el Microsoft Store. Las reglas de suscripción y pago siguen sus términos." },

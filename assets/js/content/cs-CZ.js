@@ -231,12 +231,12 @@ window.DOC_I18N["cs-CZ"] = {
         {
           id: "ref-license", title: "Zkušební verze a předplatné",
           blocks: [
-            { html: `<p>IP Poster lze <strong>30 dní</strong> zdarma vyzkoušet se všemi funkcemi. Po zkušební době stojí <strong>1.99 USD ročně</strong> a platí se přes <strong>Microsoft Store</strong>.</p>
+            { html: `<p>Samotný IP Poster je v Microsoft Store <strong>zdarma</strong>. Oznámení o změně IP poskytuje <strong>doplňkové předplatné</strong>: <strong>1,99 USD ročně</strong>, včetně <strong>1 měsíce bezplatného zkušebního období</strong>.</p>
               <ul>
-                <li><strong>Zkušební verze</strong> — 30 dní, plná funkčnost.</li>
-                <li><strong>Předplatné</strong> — 1.99 USD/rok přes Microsoft Store. Licence sleduje váš účet Microsoft, takže po přeinstalaci nebo přechodu na jiný počítač (stejný účet) se automaticky obnoví.</li>
-                <li><strong>Po vypršení</strong> — nové e-maily o změně IP se zastaví a místo nich se posílá připomenutí o obnovení; obnovení obnoví všechna upozornění.</li>
-                <li><strong>Stav</strong> — software při spuštění zkontroluje stav předplatného přes Microsoft Store; můžete jej vidět také v dialogu O aplikaci.</li>
+                <li><strong>Předplatné</strong> — 1,99 USD/rok přes Microsoft Store; licence sleduje váš účet Microsoft.</li>
+                <li><strong>Bezplatné zkušební období</strong> — 1 měsíc, plná funkčnost.</li>
+                <li><strong>Po vypršení</strong> — nové e-maily o změně IP se zastaví a posílá se připomínka obnovení.</li>
+                <li><strong>Stav</strong> — software čte pouze stav licence z Microsoft Store; zbývající dny jsou na hlavním banneru a v okně O aplikaci.</li>
               </ul>` },
             { note: "info", title: "Zbývající dny v dialogu O aplikaci", body: "Dialog O aplikaci zobrazuje zbývající dny zkušební verze, upozornění na brzké vypršení nebo aktivní předplatné. Po vypršení obnovte předplatné ve Storu pomocí položky v nabídce v oznamovací oblasti nebo v dialogu O aplikaci." },
             { note: "warn", title: "Platby spravujte v obchodě", body: "Nákup, obnovení, zrušení a vrácení zajišťuje Microsoft Store. Pravidla předplatného a plateb se řídí jeho podmínkami." },

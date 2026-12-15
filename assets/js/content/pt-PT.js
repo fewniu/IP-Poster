@@ -237,12 +237,12 @@ window.DOC_I18N["pt-PT"] = {
         {
           id: "ref-license", title: "Teste e subscrição",
           blocks: [
-            { html: `<p>O IP Poster é gratuito para experimentar durante <strong>30 dias</strong> com todas as funcionalidades ativas. Após o teste custa <strong>1,99 USD por ano</strong>, faturado através da <strong>Microsoft Store</strong>.</p>
+            { html: `<p>O IP Poster em si é <strong>gratuito</strong> na Microsoft Store. As notificações de alteração de IP vêm do <strong>suplemento de subscrição</strong>: <strong>1,99 USD por ano</strong>, com <strong>1 mês de teste gratuito</strong>.</p>
               <ul>
-                <li><strong>Teste</strong> — 30 dias, funcionalidade completa.</li>
-                <li><strong>Subscrição</strong> — 1,99 USD/ano via Microsoft Store. A licença segue a sua conta Microsoft, pelo que reinstalar ou mudar para outro PC com a mesma conta a restaura automaticamente.</li>
-                <li><strong>Após expiração</strong> — os novos e-mails de mudança de IP param e é enviado um lembrete de renovação em vez disso; renovar restaura todas as notificações.</li>
-                <li><strong>Estado</strong> — o software verifica o estado da subscrição através da Microsoft Store no arranque.</li>
+                <li><strong>Subscrição</strong> — 1,99 USD/ano através da Microsoft Store; a licença segue a sua conta Microsoft.</li>
+                <li><strong>Teste gratuito</strong> — 1 mês, funcionalidade completa.</li>
+                <li><strong>Após expiração</strong> — os novos e-mails de alteração de IP param e é enviado um lembrete de renovação.</li>
+                <li><strong>Estado</strong> — o software apenas lê a licença da Microsoft Store; os dias restantes aparecem no banner principal e em Sobre.</li>
               </ul>` },
             { note: "info", title: "Ver dias restantes em Sobre", body: "A caixa de diálogo Sobre mostra dias de teste restantes, aviso de expiração iminente ou estado subscrito. Após expiração, renove via Store usando a entrada Subscrever no menu da bandeja ou a caixa de diálogo Sobre." },
             { note: "warn", title: "Gira a faturação na Store", body: "Compra, renovação, cancelamento e reembolsos são tratados pela Microsoft Store. As regras de subscrição e pagamento seguem os termos da Store." },

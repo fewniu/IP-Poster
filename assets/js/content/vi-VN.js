@@ -241,12 +241,12 @@ window.DOC_I18N["vi-VN"] = {
         {
           id: "ref-license", title: "Dùng thử và đăng ký",
           blocks: [
-            { html: `<p>IP Poster được dùng thử miễn phí <strong>30 ngày</strong> với mọi tính năng được bật. Sau thời gian dùng thử là <strong>1.99 đô la Mỹ mỗi năm</strong>, thanh toán qua <strong>Microsoft Store</strong>.</p>
+            { html: `<p>Bản thân ứng dụng IP Poster <strong>miễn phí</strong> trên Microsoft Store. Thông báo thay đổi IP do <strong>add-on đăng ký</strong> cung cấp: <strong>1,99 USD mỗi năm</strong>, bao gồm <strong>1 tháng dùng thử miễn phí</strong>.</p>
               <ul>
-                <li><strong>Dùng thử</strong> — 30 ngày, đầy đủ chức năng.</li>
-                <li><strong>Đăng ký</strong> — 1.99 đô la Mỹ/năm qua Microsoft Store. Cấp phép theo tài khoản Microsoft của bạn, vì vậy cài đặt lại hoặc chuyển sang máy tính khác với cùng tài khoản sẽ tự động khôi phục.</li>
-                <li><strong>Sau khi hết hạn</strong> — các email IP thay đổi mới dừng lại và một lời nhắc gia hạn được gửi thay thế; gia hạn sẽ khôi phục mọi thông báo.</li>
-                <li><strong>Trạng thái</strong> — phần mềm kiểm tra trạng thái đăng ký qua Microsoft Store khi khởi động; bạn cũng có thể xem nó trong hộp thoại Giới thiệu.</li>
+                <li><strong>Đăng ký</strong> — 1,99 USD/năm qua Microsoft Store; giấy phép gắn với tài khoản Microsoft của bạn.</li>
+                <li><strong>Dùng thử miễn phí</strong> — 1 tháng, đầy đủ tính năng.</li>
+                <li><strong>Sau khi hết hạn</strong> — email thay đổi IP mới sẽ dừng và thay vào đó gửi lời nhắc gia hạn.</li>
+                <li><strong>Trạng thái</strong> — phần mềm chỉ đọc giấy phép từ Microsoft Store; số ngày còn lại hiển thị trên banner chính và trong hộp thoại About.</li>
               </ul>` },
             { note: "info", title: "Xem số ngày còn lại trong Giới thiệu", body: "Hộp thoại Giới thiệu hiển thị số ngày dùng thử còn lại, thông báo sắp hết hạn hoặc trạng thái đã đăng ký. Sau khi hết hạn, hãy gia hạn qua Store bằng mục Đăng ký trong menu khay hoặc hộp thoại Giới thiệu." },
             { note: "warn", title: "Quản lý thanh toán trong Store", body: "Việc mua, gia hạn, hủy và hoàn tiền do Microsoft Store xử lý. Quy tắc đăng ký và thanh toán tuân theo điều khoản của Store." },

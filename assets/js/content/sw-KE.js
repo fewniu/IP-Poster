@@ -241,12 +241,12 @@ window.DOC_I18N["sw-KE"] = {
         {
           id: "ref-license", title: "Jaribio na usajili",
           blocks: [
-            { html: `<p>IP Poster ni bure kujaribu kwa <strong>siku 30</strong> huku vipengele vyote vikiwa vimewashwa. Baada ya jaribio ni <strong>US$1.99 kwa mwaka</strong>, kudengenezwa kupitia <strong>Microsoft Store</strong>.</p>
+            { html: `<p>Programu yenyewe ya IP Poster ni <strong>bure</strong> kwenye Microsoft Store. Arifa za mabadiliko ya IP hutolewa na <strong>nyongeza ya usajili</strong>: <strong>US$1.99 kwa mwaka</strong>, ikijumuisha <strong>mwezi 1 wa majaribio bure</strong>.</p>
               <ul>
-                <li><strong>Jaribio</strong> — siku 30, utendakazi kamili.</li>
-                <li><strong>Usajili</strong> — US$1.99/mwaka kupitia Microsoft Store. Leseni inafuata akaunti yako ya Microsoft, kwa hivyo kusakinisha tena au kuhamia PC nyingine kwa akaunti ile ile huirejesha kiotomatiki.</li>
-                <li><strong>Baada ya kuisha</strong> — barua pepe mpya za mabadiliko ya IP zinasimama na ukumbusho wa kusasisha hutumiwa badala yake; kusasisha hurejesha taarifa zote.</li>
-                <li><strong>Hali</strong> — programu huangalia hali ya usajili kupitia Microsoft Store wakati wa kuanza; unaweza kuiona pia kwenye sanduku la Kuhusu.</li>
+                <li><strong>Usajili</strong> — US$1.99/mwaka kupitia Microsoft Store; leseni inafuata akaunti yako ya Microsoft.</li>
+                <li><strong>Majaribio bure</strong> — mwezi 1, utendakazi kamili.</li>
+                <li><strong>Baada ya kuisha</strong> — barua pepe mpya za mabadiliko ya IP zitasimama na ukumbusho wa kusasisha utatumwa.</li>
+                <li><strong>Hali</strong> — programu inasoma leseni kutoka Microsoft Store tu; siku zilizobaki zinaonyeshwa kwenye onyesho kuu na sanduku la Kuhusu.</li>
               </ul>` },
             { note: "info", title: "Angalia siku zilizobaki kwenye Kuhusu", body: "Sanduku la Kuhusu linaonyesha siku za jaribio zilizobaki, taarifa ya karibu kuisha, au hali iliyosajiliwa. Baada ya kuisha, sasisha kupitia Store kwa kutumia kipengee cha usajili kwenye menyu ya tray au sanduku la Kuhusu." },
             { note: "warn", title: "Simamia malipo kwenye Store", body: "Ununuzi, usasisho, kughairi na urejeshaji wa fedha hushughulikiwa na Microsoft Store. Kanuni za usajili na malipo zinafuata masharti ya Store." },

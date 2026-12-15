@@ -241,12 +241,12 @@ window.DOC_I18N["pcm-NG"] = {
         {
           id: "ref-license", title: "Trial and subscription",
           blocks: [
-            { html: `<p>IP Poster dey free to try for <strong>30 days</strong> with all features enabled. After the trial na <strong>US$1.99 per year</strong>, wey dem dey bill through the <strong>Microsoft Store</strong>.</p>
+            { html: `<p>IP Poster im sef <strong>free</strong> for Microsoft Store. Notification for IP change dey come from <strong>subscription add-on</strong>: <strong>US$1.99 per year</strong>, plus <strong>one month free trial</strong>.</p>
               <ul>
-                <li><strong>Trial</strong> — 30 days, full functionality.</li>
-                <li><strong>Subscription</strong> — US$1.99/year via Microsoft Store. Licensing dey follow your Microsoft account, so reinstalling or moving to another PC with the same account go restore am automatic.</li>
-                <li><strong>After expiry</strong> — new IP-change emails stop and a renewal reminder dey sent instead; renewing go restore all notifications.</li>
-                <li><strong>Status</strong> — the software dey check subscription state through the Microsoft Store at startup; you fit see am for the About dialog too.</li>
+                <li><strong>Subscription</strong> — US$1.99/year thru Microsoft Store; licence dey follow your Microsoft account.</li>
+                <li><strong>Free trial</strong> — one month, full functionality.</li>
+                <li><strong>After expiry</strong> — new IP change email go stop and dem go send renewal reminder instead.</li>
+                <li><strong>Status</strong> — the software dey only read Microsoft Store licence; days wey remain dey show for the main banner and the About box.</li>
               </ul>` },
             { note: "info", title: "See days left in About", body: "The About dialog dey show trial days left, an expiring-soon notice, or the subscribed state. After expiry, renew via the Store using the Subscribe entry in the tray menu or the About dialog." },
             { note: "warn", title: "Manage billing in the Store", body: "Purchase, renewal, cancellation and refunds dey handle by the Microsoft Store. Subscription and payment rules dey follow the Store's terms." },

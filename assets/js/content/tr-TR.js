@@ -241,12 +241,12 @@ window.DOC_I18N["tr-TR"] = {
         {
           id: "ref-license", title: "Deneme ve abonelik",
           blocks: [
-            { html: `<p>IP Poster tüm özellikler etkin biçimde <strong>30 gün</strong> ücretsiz denenebilir. Deneme süresinden sonra <strong>yılda 1.99 ABD Doları</strong> tutarındadır ve <strong>Microsoft Store</strong> üzerinden faturalandırılır.</p>
+            { html: `<p>IP Poster uygulamasının kendisi Microsoft Store'da <strong>ücretsizdir</strong>. IP değişim bildirimlerini <strong>abonelik eklentisi</strong> sağlar: <strong>yılda 1,99 ABD doları</strong>, <strong>1 aylık ücretsiz deneme</strong> dahil.</p>
               <ul>
-                <li><strong>Deneme</strong> — 30 gün, tam işlevsellik.</li>
-                <li><strong>Abonelik</strong> — Microsoft Store üzerinden yılda 1.99 ABD Doları. Lisanslama Microsoft hesabınızı takip eder; bu nedenle yeniden kurulum veya aynı hesapla başka bir bilgisayara geçiş onu otomatik olarak geri yükler.</li>
-                <li><strong>Süre dolduktan sonra</strong> — yeni IP değişikliği mailleri durur ve yerine yenileme hatırlatması gönderilir; yenileme tüm bildirimleri geri getirir.</li>
-                <li><strong>Durum</strong> — yazılım, başlangıçta Microsoft Store üzerinden abonelik durumunu kontrol eder; bunu Hakkında iletişim kutusunda da görebilirsiniz.</li>
+                <li><strong>Abonelik</strong> — Microsoft Store üzerinden yılda 1,99 ABD doları; lisans Microsoft hesabınıza bağlıdır.</li>
+                <li><strong>Ücretsiz deneme</strong> — 1 ay, tüm işlevler.</li>
+                <li><strong>Süresi dolduktan sonra</strong> — yeni IP değişim e-postaları durur ve yerine yenileme hatırlatması gönderilir.</li>
+                <li><strong>Durum</strong> — yazılım yalnızca Microsoft Store lisansını okur; kalan günler ana bannerda ve Hakkında kutusunda görünür.</li>
               </ul>` },
             { note: "info", title: "Kalan günleri Hakkında'da görün", body: "Hakkında iletişim kutusu deneme süresinin kalan günlerini, yakında sona ereceğine dair bildirimi veya abonelik durumunu gösterir. Süre dolduktan sonra tepsi menüsündeki veya Hakkında iletişim kutusundaki abonelik öğesini kullanarak Store üzerinden yenileyin." },
             { note: "warn", title: "Faturalandırmayı Store'da yönetin", body: "Satın alma, yenileme, iptal ve iadeler Microsoft Store tarafından yönetilir. Abonelik ve ödeme kuralları Store koşullarını izler." },

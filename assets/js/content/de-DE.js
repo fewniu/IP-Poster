@@ -237,12 +237,12 @@ window.DOC_I18N["de-DE"] = {
         {
           id: "ref-license", title: "Testversion und Abonnement",
           blocks: [
-            { html: `<p>IP Poster kann <strong>30 Tage</strong> kostenlos mit allen Funktionen getestet werden. Nach der Testphase kostet es <strong>1,99 US-Dollar pro Jahr</strong>, abgerechnet über den <strong>Microsoft Store</strong>.</p>
+            { html: `<p>IP Poster selbst ist im Microsoft Store <strong>kostenlos</strong>. Änderungsbenachrichtigungen kommen über das <strong>Abonnement-Add-on</strong>: <strong>1,99 US-Dollar pro Jahr</strong>, einschließlich <strong>1 Monat kostenloser Testphase</strong>.</p>
               <ul>
-                <li><strong>Testversion</strong> – 30 Tage, volle Funktionalität.</li>
-                <li><strong>Abonnement</strong> – 1,99 US-Dollar/Jahr über Microsoft Store. Die Lizenz folgt Ihrem Microsoft-Konto, sodass eine Neuinstallation oder der Wechsel auf einen anderen PC mit demselben Konto sie automatisch wiederherstellt.</li>
-                <li><strong>Nach Ablauf</strong> – neue IP-Änderungs-E-Mails stoppen und eine Verlängerungs-Erinnerung wird stattdessen gesendet; eine Verlängerung stellt alle Benachrichtigungen wieder her.</li>
-                <li><strong>Status</strong> – die Software prüft den Abonnementstatus beim Start über den Microsoft Store; Sie können ihn auch im Über-Dialog sehen.</li>
+                <li><strong>Abonnement</strong> — 1,99 US-Dollar/Jahr über den Microsoft Store; die Lizenz folgt Ihrem Microsoft-Konto.</li>
+                <li><strong>Kostenlose Testphase</strong> — 1 Monat, volle Funktionalität.</li>
+                <li><strong>Nach Ablauf</strong> — neue E-Mails zu IP-Änderungen stoppen; stattdessen wird eine Verlängerungs-Erinnerung gesendet.</li>
+                <li><strong>Status</strong> — die Software liest nur den Lizenzstatus aus dem Microsoft Store; verbleibende Tage erscheinen im Hauptbanner und unter „Über“.</li>
               </ul>` },
             { note: "info", title: "Verbleibende Tage im Über-Dialog sehen", body: "Der Über-Dialog zeigt verbleibende Testtage, einen bald-ablaufend-Hinweis oder den abonnierten Status. Nach Ablauf über den Store über den Abonnieren-Eintrag im Infobereich-Menü oder den Über-Dialog verlängern." },
             { note: "warn", title: "Abrechnung im Store verwalten", body: "Kauf, Verlängerung, Kündigung und Erstattungen werden vom Microsoft Store abgewickelt. Abonnement- und Zahlungsregeln folgen den Store-Bedingungen." },

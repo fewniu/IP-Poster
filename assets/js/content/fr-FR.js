@@ -237,12 +237,12 @@ window.DOC_I18N["fr-FR"] = {
         {
           id: "ref-license", title: "Essai et abonnement",
           blocks: [
-            { html: `<p>IP Poster est gratuit à essayer pendant <strong>30 jours</strong> avec toutes les fonctions activées. Après l'essai, il coûte <strong>1,99 $ US par an</strong>, facturé via le <strong>Microsoft Store</strong>.</p>
+            { html: `<p>IP Poster lui-même est <strong>gratuit</strong> sur le Microsoft Store. Les notifications de changement d'IP viennent du <strong>module d'abonnement</strong> : <strong>1,99 $ US par an</strong>, avec <strong>1 mois d'essai gratuit</strong>.</p>
               <ul>
-                <li><strong>Essai</strong> — 30 jours, fonctionnalité complète.</li>
-                <li><strong>Abonnement</strong> — 1,99 $ US/an via Microsoft Store. La licence suit votre compte Microsoft, donc une réinstallation ou un changement de PC avec le même compte la restaure automatiquement.</li>
-                <li><strong>Après expiration</strong> — les nouveaux e-mails de changement d'IP s'arrêtent et un rappel de renouvellement est envoyé à la place ; le renouvellement restaure toutes les notifications.</li>
-                <li><strong>Statut</strong> — le logiciel vérifie l'état de l'abonnement via le Microsoft Store au démarrage ; vous pouvez aussi le voir dans la boîte de dialogue À propos.</li>
+                <li><strong>Abonnement</strong> — 1,99 $ US/an via le Microsoft Store ; la licence suit votre compte Microsoft.</li>
+                <li><strong>Essai gratuit</strong> — 1 mois, toutes les fonctions.</li>
+                <li><strong>Après expiration</strong> — les nouveaux e-mails de changement d'IP s'arrêtent et un rappel de renouvellement est envoyé.</li>
+                <li><strong>Statut</strong> — le logiciel lit uniquement la licence du Microsoft Store ; les jours restants s'affichent sur la bannière principale et dans À propos.</li>
               </ul>` },
             { note: "info", title: "Voir les jours restants dans À propos", body: "La boîte de dialogue À propos affiche les jours d'essai restants, un avis d'expiration proche ou l'état abonné. Après expiration, renouvelez via le Store en utilisant l'entrée S'abonner dans le menu de la zone de notification ou la boîte de dialogue À propos." },
             { note: "warn", title: "Gérez la facturation dans le Store", body: "L'achat, le renouvellement, l'annulation et les remboursements sont gérés par le Microsoft Store. Les règles d'abonnement et de paiement suivent les conditions du Store." },

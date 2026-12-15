@@ -237,12 +237,12 @@ window.DOC_I18N["zh-TW"] = {
         {
           id: "ref-license", title: "試用與訂閱",
           blocks: [
-            { html: `<p>IP 信使可免費試用 <strong>30 天</strong>，功能全開。試用期結束後為 <strong>每年 1.99 美元</strong>，透過 <strong>Microsoft Store</strong> 扣款。</p>
+            { html: `<p>IP 信使本身在 Microsoft Store <strong>免費下載</strong>；IP 變化通知功能由<strong>訂閱載項</strong>提供：<strong>每年 1.99 美元</strong>，含 <strong>1 個月免費試用</strong>，試用與扣費均由 Microsoft Store 管理。</p>
               <ul>
-                <li><strong>試用期</strong>——30 天，功能完整。</li>
                 <li><strong>訂閱</strong>——每年 1.99 美元，經 Microsoft Store。授權跟隨你的 Microsoft 帳號，重裝或換到另一台電腦（同一帳號）會自動恢復。</li>
+                <li><strong>免費試用</strong>——1 個月，功能完整，在商店取得訂閱時自動開始。</li>
                 <li><strong>到期後</strong>——不再發送新的 IP 變化郵件，改為發送續訂提醒；續訂後恢復全部通知。</li>
-                <li><strong>狀態</strong>——軟體在啟動時透過 Microsoft Store 檢查訂閱狀態，也可在「關於」對話方塊查看。</li>
+                <li><strong>狀態</strong>——軟體只讀取 Microsoft Store 的授權狀態，不自行計時；剩餘天數顯示在主介面橫幅和「關於」對話方塊中。</li>
               </ul>` },
             { note: "info", title: "在「關於」裡看剩餘天數", body: "「關於」對話方塊會顯示試用剩餘天數、即將到期提醒或已訂閱狀態。到期後可透過系統匣選單或「關於」裡的訂閱入口前往 Microsoft Store 續訂。" },
             { note: "warn", title: "在商店管理扣款", body: "購買、續訂、取消與退款均由 Microsoft Store 處理，訂閱與付款規則以 Microsoft Store 條款為準。" },

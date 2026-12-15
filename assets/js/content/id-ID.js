@@ -241,12 +241,12 @@ window.DOC_I18N["id-ID"] = {
         {
           id: "ref-license", title: "Uji coba dan langganan",
           blocks: [
-            { html: `<p>IP Poster gratis untuk dicoba selama <strong>30 hari</strong> dengan semua fitur aktif. Setelah uji coba, biayanya <strong>US$1.99 per tahun</strong>, ditagih melalui <strong>Microsoft Store</strong>.</p>
+            { html: `<p>Aplikasi IP Poster sendiri <strong>gratis</strong> di Microsoft Store. Pemberitahuan perubahan IP disediakan <strong>add-on langganan</strong>: <strong>US$1.99 per tahun</strong>, termasuk <strong>uji coba gratis 1 bulan</strong>.</p>
               <ul>
-                <li><strong>Uji coba</strong> — 30 hari, fungsionalitas penuh.</li>
-                <li><strong>Langganan</strong> — US$1.99/tahun melalui Microsoft Store. Lisensi mengikuti akun Microsoft Anda, jadi menginstal ulang atau pindah ke PC lain dengan akun yang sama akan memulihkannya secara otomatis.</li>
-                <li><strong>Setelah kedaluwarsa</strong> — email perubahan IP baru berhenti dan pengingat perpanjangan dikirim sebagai gantinya; memperpanjang akan memulihkan semua notifikasi.</li>
-                <li><strong>Status</strong> — perangkat lunak memeriksa status langganan melalui Microsoft Store saat memulai; Anda juga dapat melihatnya di dialog Tentang.</li>
+                <li><strong>Langganan</strong> — US$1.99/tahun melalui Microsoft Store; lisensinya terhubung ke akun Microsoft Anda.</li>
+                <li><strong>Uji coba gratis</strong> — 1 bulan, fungsionalitas penuh.</li>
+                <li><strong>Setelah kedaluwarsa</strong> — email perubahan IP baru berhenti dan diganti pengingat perpanjangan.</li>
+                <li><strong>Status</strong> — perangkat lunak hanya membaca lisensi Microsoft Store; sisa hari tampil di banner utama dan kotak Tentang.</li>
               </ul>` },
             { note: "info", title: "Lihat sisa hari di Tentang", body: "Dialog Tentang menampilkan sisa hari uji coba, pemberitahuan segera kedaluwarsa, atau status berlangganan. Setelah kedaluwarsa, perpanjang melalui Store menggunakan entri Berlangganan di menu baki atau dialog Tentang." },
             { note: "warn", title: "Kelola penagihan di Store", body: "Pembelian, perpanjangan, pembatalan, dan pengembalian dana ditangani oleh Microsoft Store. Aturan langganan dan pembayaran mengikuti ketentuan Store." },

@@ -241,12 +241,12 @@ window.DOC_I18N["ko-KR"] = {
         {
           id: "ref-license", title: "체험 및 구독",
           blocks: [
-            { html: `<p>IP Poster는 모든 기능이 활성화된 상태로 <strong>30일</strong> 동안 무료로 사용해 볼 수 있습니다. 체험 기간 이후에는 <strong>연간 1.99달러(US$)</strong>이며 <strong>Microsoft Store</strong>를 통해 청구됩니다.</p>
+            { html: `<p>IP Poster 자체는 Microsoft Store에서 <strong>무료</strong>입니다. IP 변경 알림은 <strong>구독 추가 기능</strong>이 제공합니다. <strong>연간 US$1.99</strong>이며 <strong>1개월 무료 체험</strong>이 포함됩니다.</p>
               <ul>
-                <li><strong>체험</strong> — 30일, 전체 기능.</li>
-                <li><strong>구독</strong> — Microsoft Store를 통해 연 1.99달러(US$). 라이선스는 Microsoft 계정을 따르므로 같은 계정으로 재설치하거나 다른 PC로 이동하면 자동으로 복원됩니다.</li>
-                <li><strong>만료 후</strong> — 새 IP 변경 이메일이 중단되고 대신 갱신 안내가 전송됩니다. 갱신하면 모든 알림이 복원됩니다.</li>
-                <li><strong>상태</strong> — 소프트웨어는 시작 시 Microsoft Store를 통해 구독 상태를 확인하며 정보 대화 상자에서도 볼 수 있습니다.</li>
+                <li><strong>구독</strong> — Microsoft Store를 통해 연간 US$1.99. 라이선스는 Microsoft 계정에 연결됩니다.</li>
+                <li><strong>무료 체험</strong> — 1개월, 전체 기능.</li>
+                <li><strong>만료 후</strong> — 새로운 IP 변경 이메일이 중단되고 갱신 알림이 대신 발송됩니다.</li>
+                <li><strong>상태</strong> — 소프트웨어는 Microsoft Store의 라이선스만 읽습니다. 남은 일수는 메인 배너와 정보 대화 상자에 표시됩니다.</li>
               </ul>` },
             { note: "info", title: "정보에서 남은 일수 확인", body: "정보 대화 상자에 체험 남은 일수, 곧 만료 안내 또는 구독 상태가 표시됩니다. 만료 후에는 트레이 메뉴의 구독 항목이나 정보 대화 상자를 통해 Store에서 갱신하세요." },
             { note: "warn", title: "Store에서 청구 관리", body: "구매, 갱신, 취소 및 환불은 Microsoft Store에서 처리됩니다. 구독 및 결제 규칙은 Store 약관을 따릅니다." },

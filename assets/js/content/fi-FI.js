@@ -237,12 +237,12 @@ window.DOC_I18N["fi-FI"] = {
         {
           id: "ref-license", title: "Kokeiluversio ja tilaus",
           blocks: [
-            { html: `<p>IP Posteria voi kokeilla ilmaiseksi <strong>30 päivää</strong> kaikki toiminnot käytössä. Kokeilun jälkeen se maksaa <strong>1,99 USD vuodessa</strong>, ja se veloitetaan <strong>Microsoft Storen</strong> kautta.</p>
+            { html: `<p>Itse IP Poster on <strong>ilmainen</strong> Microsoft Storessa. IP-muutosilmoitukset tulevat <strong>tilauslisästä</strong>: <strong>1,99 USD vuodessa</strong>, sisältäen <strong>1 kuukauden ilmaisen kokeilun</strong>.</p>
               <ul>
-                <li><strong>Kokeiluversio</strong> — 30 päivää, täysi toiminnallisuus.</li>
-                <li><strong>Tilaus</strong> — 1,99 USD/vuosi Microsoft Storen kautta. Lisenssi seuraa Microsoft-tiliäsi, joten uudelleenasennus tai siirtyminen toiseen tietokoneeseen (sama tili) palauttaa sen automaattisesti.</li>
-                <li><strong>Vanhenemisen jälkeen</strong> — uudet IP-muutos-sähköpostit lopetetaan ja tilausmuistutus lähetetään sen sijaan; tilauksen uusiminen palauttaa kaikki ilmoitukset.</li>
-                <li><strong>Tila</strong> — ohjelmisto tarkistaa tilauksen tilan Microsoft Storen kautta käynnistyksessä.</li>
+                <li><strong>Tilaus</strong> — 1,99 USD/vuosi Microsoft Storen kautta; lisenssi seuraa Microsoft-tiliäsi.</li>
+                <li><strong>Ilmainen kokeilu</strong> — 1 kuukausi, täysi toiminnallisuus.</li>
+                <li><strong>Voimassaolon päätyttyä</strong> — uudet IP-muutosviestit loppuvat ja lähetetään uusimismuistutus.</li>
+                <li><strong>Tila</strong> — ohjelmisto lukee vain Microsoft Storen lisenssin; jäljellä olevat päivät näkyvät pääbannerissa ja Tietoja-ikkunassa.</li>
               </ul>` },
             { note: "info", title: "Näe jäljellä olevat päivät Tietoja-ikkunassa", body: "Tietoja-ikkuna näyttää kokeilupäivien jäljellä, vanhentumisvaroituksen tai tilaustilan. Vanhentumisen jälkeen uusi tilaus Storessa käyttäen tehtäväpalkin Tilaa-kohteen tai Tietoja-ikkunan." },
             { note: "warn", title: "Hallinnoi laskutusta kaupassa", body: "Osto, uusiminen, peruutus ja hyvitykset hoitaa Microsoft Store. Tilauksen ja maksun säännöt noudattavat sen ehtoja." },

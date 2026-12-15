@@ -241,12 +241,12 @@ window.DOC_I18N["hu-HU"] = {
         {
           id: "ref-license", title: "Próbaidőszak és előfizetés",
           blocks: [
-            { html: `<p>Az IP Poster <strong>30 napig</strong> ingyenesen kipróbálható, minden funkció bekapcsolva. A próbaidőszak után <strong>évi 1.99 USD</strong>, a <strong>Microsoft Store</strong>-on keresztül számlázva.</p>
+            { html: `<p>Magával az IP Poster alkalmazás <strong>ingyenes</strong> a Microsoft Store-ban. Az IP-változási értesítéseket az <strong>előfizetési bővítmény</strong> adja: <strong>évi 1,99 USD</strong>, <strong>1 hónap ingyenes próbaidővel</strong>.</p>
               <ul>
-                <li><strong>Próbaidőszak</strong> — 30 nap, teljes funkcionalitás.</li>
-                <li><strong>Előfizetés</strong> — évi 1.99 USD a Microsoft Store-on keresztül. A licenc a Microsoft-fiókjához kötődik, így újratelepítéskor vagy ugyanazzal a fiókkal másik számítógépre költözéskor automatikusan visszaáll.</li>
-                <li><strong>Lejárat után</strong> — az új IP-változási e-mailek leállnak, helyettük megújítási emlékeztetőt küld a program; a megújítás visszaállítja az összes értesítést.</li>
-                <li><strong>Állapot</strong> — a szoftver indításkor a Microsoft Store-on keresztül ellenőrzi az előfizetés állapotát; a Névjegy párbeszédablakban is látható.</li>
+                <li><strong>Előfizetés</strong> — évi 1,99 USD a Microsoft Store-on; a licenc a Microsoft-fiókjához kötődik.</li>
+                <li><strong>Ingyenes próbaidő</strong> — 1 hónap, teljes funkcionalitás.</li>
+                <li><strong>Lejárat után</strong> — az új IP-változási e-mailek leállnak, helyettük megújítási emlékeztetőt küld.</li>
+                <li><strong>Állapot</strong> — a szoftver csak a Microsoft Store licencét olvassa; a hátralévő napok a fő banneren és a Névjegyben láthatók.</li>
               </ul>` },
             { note: "info", title: "A hátralévő napok a Névjegyben", body: "A Névjegy párbeszédablak mutatja a próbaidőszak hátralévő napjait, a közelgő lejárat figyelmeztetését vagy az aktív előfizetést. Lejárat után újítsa meg az előfizetést a Store-ban a tálcamenü vagy a Névjegy párbeszédablak előfizetési pontján keresztül." },
             { note: "warn", title: "Számlázás kezelése a Store-ban", body: "A vásárlást, megújítást, lemondást és visszatérítést a Microsoft Store intézi. Az előfizetési és fizetési szabályok a Store feltételeit követik." },

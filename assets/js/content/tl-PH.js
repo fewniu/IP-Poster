@@ -241,12 +241,12 @@ window.DOC_I18N["tl-PH"] = {
         {
           id: "ref-license", title: "Trial at subscription",
           blocks: [
-            { html: `<p>Ang IP Poster ay libreng subukan sa loob ng <strong>30 araw</strong> na ang lahat ng feature ay pinagana. Pagkatapos ng trial ito ay <strong>1.99 dolyar ng US bawat taon</strong>, na ibinabayad sa pamamagitan ng <strong>Microsoft Store</strong>.</p>
+            { html: `<p>Ang mismong app na IP Poster ay <strong>libre</strong> sa Microsoft Store. Ang mga abiso sa pagbabago ng IP ay inilalaan ng <strong>subscription add-on</strong>: <strong>US$1.99 bawat taon</strong>, kasama ang <strong>1 buwan ng libreng trial</strong>.</p>
               <ul>
-                <li><strong>Trial</strong> — 30 araw, buong functionality.</li>
-                <li><strong>Subscription</strong> — 1.99 dolyar ng US/taon sa pamamagitan ng Microsoft Store. Sinusundan ng paglilisensya ang iyong Microsoft account, kaya ang muling pag-install o paglipat sa ibang PC na may parehong account ay awtomatikong nagre-restore nito.</li>
-                <li><strong>Pagkatapos mag-expire</strong> — humihinto ang mga bagong IP-change email at isang renewal reminder ang ipinapadala sa halip; ang pag-renew ay nagpapanumbalik ng lahat ng notifikasyon.</li>
-                <li><strong>Status</strong> — sinusuri ng software ang estado ng subscription sa pamamagitan ng Microsoft Store sa pagsisimula; makikita mo rin ito sa About dialog.</li>
+                <li><strong>Subscription</strong> — US$1.99/taon sa pamamagitan ng Microsoft Store; sumusunod ang lisensya sa iyong Microsoft account.</li>
+                <li><strong>Libreng trial</strong> — 1 buwan, kumpletong functionality.</li>
+                <li><strong>Pagkatapos ng expiry</strong> — titigil ang mga bagong email ng pagbabago ng IP at ipapadala na lang ang paalala sa renewal.</li>
+                <li><strong>Estado</strong> — ang software ay binabasa lang ang lisensya mula sa Microsoft Store; ang natitirang araw ay lalabas sa pangunahing banner at sa kahon ng About.</li>
               </ul>` },
             { note: "info", title: "Tingnan ang mga araw na natitira sa About", body: "Ang About dialog ay nagpapakita ng mga trial days left, isang expiring-soon notice, o ang subscribed state. Pagkatapos mag-expire, mag-renew sa pamamagitan ng Store gamit ang Subscribe na entry sa tray menu o ang About dialog." },
             { note: "warn", title: "Pamahalaan ang pagsingil sa Store", body: "Ang pagbili, pag-renew, pagkansela at mga refund ay hinahawakan ng Microsoft Store. Ang mga patakaran sa subscription at pagbabayad ay sumusunod sa mga tuntunin ng Store." },

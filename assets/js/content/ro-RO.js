@@ -237,12 +237,12 @@ window.DOC_I18N["ro-RO"] = {
         {
           id: "ref-license", title: "Perioadă de test și abonament",
           blocks: [
-            { html: `<p>IP Poster este gratuit de încercat timp de <strong>30 de zile</strong> cu toate funcțiile activate. După perioada de test costă <strong>1.99 USD pe an</strong>, facturat prin <strong>Microsoft Store</strong>.</p>
+            { html: `<p>Însuși IP Poster este <strong>gratuit</strong> pe Microsoft Store. Notificările de modificare IP vin de la <strong>suplimentul de abonament</strong>: <strong>1,99 USD pe an</strong>, cu <strong>1 lună de probă gratuită</strong>.</p>
               <ul>
-                <li><strong>Test</strong> — 30 de zile, funcționalitate completă.</li>
-                <li><strong>Abonament</strong> — 1.99 USD/an prin Microsoft Store. Licența urmează contul dumneavoastră Microsoft, astfel încât reinstalarea sau mutarea pe alt PC cu același cont o restaurează automat.</li>
-                <li><strong>După expirare</strong> — noile e-mailuri de schimbare a IP-ului se opresc și este trimisă în schimb o reamintire de reînnoire; reînnoirea restabilește toate notificările.</li>
-                <li><strong>Stare</strong> — software-ul verifică starea abonamentului prin Microsoft Store la pornire; o puteți vedea și în fereastra Despre.</li>
+                <li><strong>Abonament</strong> — 1,99 USD/an prin Microsoft Store; licența urmează contul dvs. Microsoft.</li>
+                <li><strong>Probă gratuită</strong> — 1 lună, funcționalitate completă.</li>
+                <li><strong>După expirare</strong> — noile e-mailuri de modificare IP se opresc și se trimite un memento de reînnoire.</li>
+                <li><strong>Stare</strong> — software-ul citește doar licența din Microsoft Store; zilele rămase apar în bannerul principal și în Despre.</li>
               </ul>` },
             { note: "info", title: "Zilele rămase în fereastra Despre", body: "Fereastra Despre arată zilele rămase din perioada de test, un anunț de expirare iminentă sau starea de abonat. După expirare, reînnoiți prin Store folosind punctul de abonare din meniul zonei de notificare sau din fereastra Despre." },
             { note: "warn", title: "Gestionați facturarea în Store", body: "Achiziția, reînnoirea, anularea și rambursările sunt gestionate de Microsoft Store. Regulile de abonament și plată urmează termenii Store-ului." },

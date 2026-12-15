@@ -241,12 +241,12 @@ window.DOC_I18N["ja-JP"] = {
         {
           id: "ref-license", title: "試用とサブスクリプション",
           blocks: [
-            { html: `<p>IP ポスターは <strong>30 日間</strong>、全機能を有効にしたまま無料で試用できます。試用期間後は <strong>年額 1.99 米ドル</strong> で、<strong>Microsoft Store</strong> を通じて請求されます。</p>
+            { html: `<p>IP Poster 本体は Microsoft Store で<strong>無料</strong>です。IP 変更通知は<strong>サブスクリプションのアドオン</strong>が提供します。<strong>年 1.99 米ドル</strong>で、<strong>1 か月の無料試用</strong>付きです。</p>
               <ul>
-                <li><strong>試用</strong> — 30 日間、全機能。</li>
-                <li><strong>サブスクリプション</strong> — Microsoft Store 経由で年額 1.99 米ドル。ライセンスは Microsoft アカウントに紐づくため、同じアカウントでの再インストールや別 PC への移行でも自動的に復元されます。</li>
-                <li><strong>期限切れ後</strong> — 新しい IP 変化メールは停止し、代わりに更新のリマインダーが送信されます。更新するとすべての通知が復元されます。</li>
-                <li><strong>状態</strong> — ソフトウェアは起動時に Microsoft Store を通じてサブスクリプション状態を確認します。「バージョン情報」ダイアログでも確認できます。</li>
+                <li><strong>サブスクリプション</strong> — Microsoft Store 経由で年 1.99 米ドル。ライセンスは Microsoft アカウントに紐づきます。</li>
+                <li><strong>無料試用</strong> — 1 か月、全機能。</li>
+                <li><strong>期限切れ後</strong> — 新しい IP 変更メールは送られず、更新のリマインダーが届きます。</li>
+                <li><strong>状態</strong> — ソフトウェアは Microsoft Store のライセンスのみを読み取ります。残り日数はメインバナーと「バージョン情報」に表示されます。</li>
               </ul>` },
             { note: "info", title: "残り日数はバージョン情報で", body: "「バージョン情報」ダイアログには、試用の残り日数、まもなく期限切れの通知、またはサブスクライブ済み状態が表示されます。期限切れ後は、トレイメニューまたは「バージョン情報」ダイアログのサブスクライブ項目からストアで更新してください。" },
             { note: "warn", title: "請求はストアで管理", body: "購入、更新、キャンセル、返金は Microsoft Store が処理します。サブスクリプションと支払いの規則はストアの規約に従います。" },
